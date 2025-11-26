@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--    <style name="Theme.KotlinPractice" parent="android:Theme.Material.Light.NoActionBar" />-->
+    <!--    <style name="Theme.KotlinPractice" parent="Theme.AppCompat.Light.NoActionBar" />-->
+    <!--<style name="Theme.MyAppHybrid" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">false</item>
+    </style>-->
+
+
+    <!-- Hybrid theme for Compose + Fragment Navigation -->
+    <style name="Theme.KotlinPractice" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:forceDarkAllowed" tools:targetApi="29">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+
+        <!-- Required for Compose + AppCompat Navigation -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+</resources>
+
+
+

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">KotlinPractice</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_loader_timer">LoaderTimer</string>
+    <string name="title_activity_network_snackbar">NetworkSnackbar</string>
+    <string name="title_activity_shimmer_box">ShimmerBox</string>
+    <string name="title_activity_network_aware_ui">NetworkAwareUI</string>
+    <string name="title_activity_network_aware_screen">NetworkAwareScreen</string>
+    <string name="title_activity_dynamic_content_example">DynamicContentExample</string>
+    <string name="title_activity_recompose_and_state">RecomposeAndState</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_state_to_view_model">StateToViewModel</string>
+</resources>
