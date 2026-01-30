@@ -79,14 +79,14 @@ fun LoginScreenCompose(){
                     onValueChange = { text = it
                         arraylist.add(text)
                         },
-                    label = { Text("Enter the User Name")}
+                    label = { Text("Enter the User Name Naveen Raj G")}
                 )
                 OutlinedTextField(
                     value = EmialText,
                     onValueChange = {EmialText = it
                         arraylist.add(EmialText)
                      },
-                    label = {Text("Enter the Mail Id")},
+                    label = {Text("Enter the Mail Id naveenraj@gmail.com")},
                     singleLine = true
                 )
 
